@@ -45,9 +45,10 @@ nav a:hover{color:var(--ink)}
 
 /* ---------- About ---------- */
 .about-grid{display:grid;grid-template-columns:220px 1fr;gap:44px;align-items:center}
-.avatar{width:200px;height:200px;border-radius:28px;display:flex;align-items:center;justify-content:center;
-        background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;
-        font-size:4.5rem;font-weight:800;box-shadow:0 14px 34px rgba(124,92,255,.35)}
+.avatar{
+  width:200px;height:200px;border-radius:28px;object-fit:cover;
+  box-shadow:0 14px 34px rgba(124,92,255,.35);
+}
 .about-grid p{color:var(--muted);margin-bottom:14px;max-width:640px}
 .about-grid strong{color:var(--ink)}
 
