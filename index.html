@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Braide Deinyibo Donald — Web Developer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav-wrap">
+    <a class="brand" href="#top">braide<span>.dev</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu">☰</button>
+    <nav id="siteNav">
+      <a href="#about">About</a>
+      <a href="#stack">Stack</a>
+      <a href="#vault">Build Vault</a>
+      <a href="#socials">Socials</a>
+      <a href="#contact" class="nav-cta">Hire Me</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">Web Developer · Lagos, Nigeria</p>
+    <h1>Hi, I'm <span class="hl">Braide Deinyibo Donald</span>.<br>I build websites.</h1>
+    <p class="lede">Welcome to my personal site — a vault on the internet where every website
+       and project I build is collected, displayed and kept up to date.</p>
+    <a href="#vault" class="btn btn-primary">Open the Build Vault</a>
+    <a href="#contact" class="btn btn-ghost">Hire me</a>
+    <div class="hero-chips">
+      <span>📍 Lagos, Nigeria</span>
+      <span>💻 Web Developer</span>
+      <span><span class="dot-live">●</span> Available for projects</span>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="avatar">B</div>
+      <div>
+        <div class="sec-head">
+          <p class="eyebrow">About Me</p>
+          <h2>The developer behind the builds</h2>
+        </div>
+        <p>I'm <strong>Braide Deinyibo Donald</strong>, a web developer based in Lagos, Nigeria.
+           I design and build websites — from business sites and landing pages to full web apps.</p>
+        <p>This site is my <strong>Build Vault</strong>: every project I ship lives here,
+           so clients can see what I can do — and I can watch how far I've come.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="stack">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">What I Work With</p>
+      <h2>My Stack</h2>
+    </div>
+    <div class="stack-grid">
+      <div class="stack-card">
+        <h3>// Frontend</h3>
+        <div class="chips">
+          <span class="chip">HTML5</span><span class="chip">CSS3</span>
+          <span class="chip">JavaScript</span><span class="chip">React</span>
+        </div>
+      </div>
+      <div class="stack-card">
+        <h3>// Design &amp; UI</h3>
+        <div class="chips">
+          <span class="chip">Responsive Design</span><span class="chip">Flexbox &amp; Grid</span>
+          <span class="chip">Animations</span>
+        </div>
+      </div>
+      <div class="stack-card">
+        <h3>// Tools &amp; Workflow</h3>
+        <div class="chips">
+          <span class="chip">Git &amp; GitHub</span><span class="chip">VS Code</span>
+          <span class="chip">Chrome DevTools</span><span class="chip">Deployment</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="vault">
+  <div class="wrap">
+    <div class="vault-top">
+      <div>
+        <p class="eyebrow">My Work</p>
+        <h2>The Build Vault <span class="count">(<span id="buildCount">0</span>)</span></h2>
+        <p>Everything I've built, saved right here in your browser — add a new build any time.</p>
+      </div>
+      <button class="btn btn-primary" id="openModal">＋ Add New Build</button>
+    </div>
+    <div class="grid" id="buildGrid"></div>
+  </div>
+</section>
+
+<section id="socials">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Find Me Online</p>
+      <h2>Socials</h2>
+    </div>
+    <div class="social-grid">
+      <a class="social-card" href="#" target="_blank" rel="noopener">
+        <span><strong>GitHub</strong><small>@your-username</small></span><span class="arrow">→</span>
+      </a>
+      <a class="social-card" href="#" target="_blank" rel="noopener">
+        <span><strong>LinkedIn</strong><small>Braide Deinyibo Donald</small></span><span class="arrow">→</span>
+      </a>
+      <a class="social-card" href="#" target="_blank" rel="noopener">
+        <span><strong>X (Twitter)</strong><small>@your-handle</small></span><span class="arrow">→</span>
+      </a>
+      <a class="social-card" href="#" target="_blank" rel="noopener">
+        <span><strong>WhatsApp</strong><small>Chat with me</small></span><span class="arrow">→</span>
+      </a>
+      <a class="social-card" href="#" target="_blank" rel="noopener">
+        <span><strong>Email</strong><small>you@example.com</small></span><span class="arrow">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-card">
+      <h2>Have a project in mind?</h2>
+      <p>I build business websites, landing pages and web apps. Let's talk about yours.</p>
+      <a href="#" class="btn">Send me an email</a>
+      <a href="#" class="btn btn-ghost">WhatsApp me</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Braide Deinyibo Donald · <span>Built by me, with a little help from Kira</span></div>
+</footer>
+
+<!-- Add New Build modal -->
+<div class="overlay" id="overlay">
+  <div class="modal">
+    <button class="modal-close" id="closeModal" aria-label="Close">✕</button>
+    <h3>Add New Build to Vault</h3>
+    <p class="sub">It will appear in your vault instantly and stay saved in this browser.</p>
+    <form id="buildForm">
+      <label for="f-title">Build Title *</label>
+      <input id="f-title" type="text" placeholder="e.g. Restaurant Booking Website" required>
+      <div class="row">
+        <div>
+          <label for="f-cat">Category</label>
+          <select id="f-cat">
+            <option>Client Website</option>
+            <option>Web App</option>
+            <option>Personal Project</option>
+            <option>UI &amp; Design</option>
+            <option>Learning Project</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div>
+          <label for="f-status">Deployment Status</label>
+          <select id="f-status">
+            <option value="live">Live / Deployed</option>
+            <option value="dev" selected>In Development</option>
+            <option value="plan">Planned</option>
+          </select>
+        </div>
+      </div>
+
+      <label for="f-stack">Tech Stack (comma-separated)</label>
+      <input id="f-stack" type="text" placeholder="e.g. HTML, CSS, JavaScript">
+
+      <label for="f-sum">Tagline / Summary</label>
+      <input id="f-sum" type="text" placeholder="One sentence that sells this build">
+
+      <label for="f-notes">Architecture &amp; Key Features Notes</label>
+      <textarea id="f-notes" rows="3" placeholder="What it does, how it's put together, standout features…"></textarea>
+
+      <div class="row">
+        <div>
+          <label for="f-live">Live URL</label>
+          <input id="f-live" type="url" placeholder="https://…">
+        </div>
+        <div>
+          <label for="f-repo">Repository / Source URL</label>
+          <input id="f-repo" type="url" placeholder="https://github.com/…">
+        </div>
+      </div>
+
+      <label for="f-cover">Cover Image URL (optional)</label>
+      <input id="f-cover" type="url" placeholder="https://…/screenshot.png">
+
+      <label for="f-grad">Cover Gradient Theme (used when there's no image)</label>
+      <select id="f-grad">
+        <option value="g1">Indigo Night</option>
+        <option value="g2">Violet Pulse</option>
+        <option value="g3">Teal Wave</option>
+        <option value="g4">Graphite</option>
+      </select>
+
+      <div class="check">
+        <input id="f-pin" type="checkbox">
+        <label for="f-pin">Pin as Featured Build</label>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="cancelModal" style="margin:0">Cancel</button>
+        <button type="submit" class="btn btn-primary">Save Build</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
